@@ -1,6 +1,3 @@
-## NAME
-               myback
-
 ## SYNOPSIS
                myback [--help|-h] [--action|-a] action [--dir|-d] path [--host|-h] host
                        [--type|-b] backup_type [--user|-u] database_user
