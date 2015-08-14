@@ -1,6 +1,6 @@
 # Myback utility
 
-this is utility for backing up mysql/mariadb databases in straigthforward manner and also uploading backups to AWS glacier. Features include:
+this is cli utility for backing up mysql/mariadb databases in straigthforward manner and also uploading backups to AWS glacier. Features include:
 
 - backup InnoDb databases online, MYISAM (not online) locally or remotely (it uses percona innobackupex utility)
 - full/incremental backups
