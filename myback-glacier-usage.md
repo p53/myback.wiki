@@ -19,8 +19,8 @@ Utility for uploading and managing backups between host and glacier
                        requires: dir
 
                    get
-                       retrieves and downloads files with uuid as supplied id to the directory
-                       specified in location parameter
+                       retrieves, downloads files with uuid as supplied id to the directory
+                       specified in location parameter/get and restores backup to location/restore
                        requires: dir, id, location
 
                    clean
@@ -74,7 +74,7 @@ different:
 
 command retrievs, waits for retrieve end (in glacier it takes approx. 4+ hours)
 and downloads backup with uuid ffaafb60-158e-11e5-a6ea-0ef14e8692d9
-to directory /glacier/download:
+to directory /glacier/download/get and then restores to /glacier/download/restore:
 
 `myback-glacier -a get -d /backups -l /glacier/download -i ffaafb60-158e-11e5-a6ea-0ef14e8692d9`
 
