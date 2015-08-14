@@ -2,7 +2,8 @@
 
 this is utility for backing up mysql/mariadb databases in straigthforward manner and also uploading backups to AWS glacier. Features include:
 
-- backup InnoDb databases online locally or remotely (it uses percona innobackupex utility)
+- backup InnoDb databases online, MYISAM (not online) locally or remotely (it uses percona innobackupex utility)
+- full/incremental backups
 - list backups local/remote
 - restore backups in one command
 - dump database/databases from backups in one command
