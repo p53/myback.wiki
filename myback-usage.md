@@ -1,13 +1,13 @@
 ## SYNOPSIS
-               myback [--help|-h] [--action|-a] action [--dir|-d] path [--host|-h] host
-                       [--type|-b] backup_type [--user|-u] database_user
-                       [--pass|-s] password [--loc|-l] location_of_mysql_dir
-                       [--id|-i] id_of_backup [--dbname|-n] database_name
-                       [--socket|o] socket
+myback [--help|-h] [--action|-a] action [--dir|-d] path [--host|-h] host
+       [--type|-b] backup_type [--user|-u] database_user
+       [--pass|-s] password [--loc|-l] location_of_mysql_dir
+       [--id|-i] id_of_backup [--dbname|-n] database_name
+       [--socket|o] socket
 
 ## DESCRIPTION
-               Utility for backing up mysql, backups whole server, full or incremental
-               backups
+Utility for backing up mysql, backups whole server, full or incremental
+backups
 
 ## OPTIONS
        --help|-h
