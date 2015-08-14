@@ -1,18 +1,18 @@
-NAME
+## NAME
                myback
 
-SYNOPSIS
+## SYNOPSIS
                myback [--help|-h] [--action|-a] action [--dir|-d] path [--host|-h] host
                        [--type|-b] backup_type [--user|-u] database_user
                        [--pass|-s] password [--loc|-l] location_of_mysql_dir
                        [--id|-i] id_of_backup [--dbname|-n] database_name
                        [--socket|o] socket
 
-DESCRIPTION
+## DESCRIPTION
                Utility for backing up mysql, backups whole server, full or incremental
                backups
 
-OPTIONS
+## OPTIONS
        --help|-h
                        prints help for utility
 
@@ -97,7 +97,7 @@ OPTIONS
                    same size of incremental backup as full backup, this is because mysql innodb tables
                    are recreated and thus considered changed
 
-EXAMPLES
+## EXAMPLES
            We have two servers host1 and host2.
 
            We are on the host with name host1. We are making local backup of mysql
@@ -156,13 +156,4 @@ EXAMPLES
            (script runs its own mysql instance with configuration from remote backup client):
 
            myback -a dump_rmt -d /remote/backups -i 8b65d676-15c5-11e5-a6ea-0ef14e8692d9 -h host1_CUSTOM -l /remote/restore -n all
-
-AUTHOR
-           PAVOL IPOTH <pavol.ipoth@gmail.com>
-
-COPYRIGHT
-           Pavol Ipoth, ALL RIGHTS RESERVED, 2015
-
-License
-           GPLv3
 
